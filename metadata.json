@@ -1,0 +1,6 @@
+{
+  "name": "Shikharji Bhomiyajee Travels",
+  "description": "24/7 cab, local transfer, multi-tirth circuit, and outstation travel service in Madhuban, Giridih, Jharkhand 825329 serving Shri Sammed Shikharji pilgrims.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
